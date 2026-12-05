@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="NAVVC">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!-- Login -->
+        <scene sceneID="LOGINSCENE">
+            <objects>
+                <viewController id="LOGINVC" customClass="LoginViewController" customModule="NBA_App" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="LOGINVIEW">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="NBA_Logo " translatesAutoresizingMaskIntoConstraints="NO" id="NBAIMAGE">
+                                <rect key="frame" x="151.5" y="84" width="90" height="180"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="90" id="NBAIMAGEWIDTH"/>
+                                    <constraint firstAttribute="height" constant="180" id="NBAIMAGEHEIGHT"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Correo" translatesAutoresizingMaskIntoConstraints="NO" id="EMAILLABEL">
+                                <rect key="frame" x="35" y="284" width="323" height="21"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" borderStyle="roundedRect" placeholder="Ingresa tu correo" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="EMAILFIELD">
+                                <rect key="frame" x="35" y="310" width="323" height="42"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <textInputTraits keyboardType="emailAddress" textContentType="emailAddress" autocapitalizationType="none" autocorrectionType="no"/>
+                            </textField>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Contraseña" translatesAutoresizingMaskIntoConstraints="NO" id="PASSWORDLABEL">
+                                <rect key="frame" x="35" y="370" width="323" height="21"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" borderStyle="roundedRect" placeholder="Ingresa tu contraseña" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="PASSFIELD">
+                                <rect key="frame" x="35" y="396" width="323" height="42"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <textInputTraits textContentType="password" autocorrectionType="no" secureTextEntry="YES"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" buttonType="system" translatesAutoresizingMaskIntoConstraints="NO" id="LOGINBTN">
+                                <rect key="frame" x="35" y="466" width="323" height="52"/>
+                                <color key="backgroundColor" red="0.78" green="0.04" blue="0.20" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="52" id="LOGINBTNHEIGHT"/>
+                                </constraints>
+                                <state key="normal" title="Ingresar">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <connections>
+                                    <action selector="btnIngresar:" destination="LOGINVC" eventType="touchUpInside" id="LOGINACTION"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" buttonType="system" translatesAutoresizingMaskIntoConstraints="NO" id="REGISTERBTN">
+                                <rect key="frame" x="35" y="530" width="323" height="52"/>
+                                <color key="backgroundColor" red="0.02" green="0.45" blue="0.91" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="52" id="REGISTERBTNHEIGHT"/>
+                                </constraints>
+                                <state key="normal" title="Registrar">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <connections>
+                                    <action selector="btnRegistrar:" destination="LOGINVC" eventType="touchUpInside" id="REGISTERACTION"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" buttonType="system" translatesAutoresizingMaskIntoConstraints="NO" id="FORGOTBTN">
+                                <rect key="frame" x="65" y="600" width="263" height="28"/>
+                                <state key="normal" title="¿Olvidaste tu contraseña? Aquí">
+                                    <color key="titleColor" red="0.0" green="0.36" blue="0.70" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </state>
+                                <connections>
+                                    <action selector="btnOlvidasteContrasena:" destination="LOGINVC" eventType="touchUpInside" id="FORGOTACTION"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="LOGINSAFE"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="NBAIMAGE" firstAttribute="top" secondItem="LOGINSAFE" secondAttribute="top" constant="25" id="LOGINIMAGE_TOP"/>
+                            <constraint firstItem="NBAIMAGE" firstAttribute="centerX" secondItem="LOGINVIEW" secondAttribute="centerX" id="LOGINIMAGE_CENTER"/>
+                            <constraint firstItem="EMAILLABEL" firstAttribute="top" secondItem="NBAIMAGE" secondAttribute="bottom" constant="20" id="EMAILLABEL_TOP"/>
+                            <constraint firstItem="EMAILLABEL" firstAttribute="leading" secondItem="LOGINSAFE" secondAttribute="leading" constant="35" id="EMAILLABEL_LEADING"/>
+                            <constraint firstItem="LOGINSAFE" firstAttribute="trailing" secondItem="EMAILLABEL" secondAttribute="trailing" constant="35" id="EMAILLABEL_TRAILING"/>
+                            <constraint firstItem="EMAILFIELD" firstAttribute="top" secondItem="EMAILLABEL" secondAttribute="bottom" constant="5" id="EMAILFIELD_TOP"/>
+                            <constraint firstItem="EMAILFIELD" firstAttribute="leading" secondItem="LOGINSAFE" secondAttribute="leading" constant="35" id="EMAILFIELD_LEADING"/>
+                            <constraint firstItem="LOGINSAFE" firstAttribute="trailing" secondItem="EMAILFIELD" secondAttribute="trailing" constant="35" id="EMAILFIELD_TRAILING"/>
+                            <constraint firstItem="EMAILFIELD" firstAttribute="height" constant="42" id="EMAILFIELD_HEIGHT"/>
+                            <constraint firstItem="PASSWORDLABEL" firstAttribute="top" secondItem="EMAILFIELD" secondAttribute="bottom" constant="18" id="PASSWORDLABEL_TOP"/>
+                            <constraint firstItem="PASSWORDLABEL" firstAttribute="leading" secondItem="EMAILLABEL" secondAttribute="leading" id="PASSWORDLABEL_LEADING"/>
+                            <constraint firstItem="PASSWORDLABEL" firstAttribute="trailing" secondItem="EMAILLABEL" secondAttribute="trailing" id="PASSWORDLABEL_TRAILING"/>
+                            <constraint firstItem="PASSFIELD" firstAttribute="top" secondItem="PASSWORDLABEL" secondAttribute="bottom" constant="5" id="PASSFIELD_TOP"/>
+                            <constraint firstItem="PASSFIELD" firstAttribute="leading" secondItem="EMAILFIELD" secondAttribute="leading" id="PASSFIELD_LEADING"/>
+                            <constraint firstItem="PASSFIELD" firstAttribute="trailing" secondItem="EMAILFIELD" secondAttribute="trailing" id="PASSFIELD_TRAILING"/>
+                            <constraint firstItem="PASSFIELD" firstAttribute="height" constant="42" id="PASSFIELD_HEIGHT"/>
+                            <constraint firstItem="LOGINBTN" firstAttribute="top" secondItem="PASSFIELD" secondAttribute="bottom" constant="28" id="LOGINBTN_TOP"/>
+                            <constraint firstItem="LOGINBTN" firstAttribute="leading" secondItem="EMAILFIELD" secondAttribute="leading" id="LOGINBTN_LEADING"/>
+                            <constraint firstItem="LOGINBTN" firstAttribute="trailing" secondItem="EMAILFIELD" secondAttribute="trailing" id="LOGINBTN_TRAILING"/>
+                            <constraint firstItem="REGISTERBTN" firstAttribute="top" secondItem="LOGINBTN" secondAttribute="bottom" constant="12" id="REGISTERBTN_TOP"/>
+                            <constraint firstItem="REGISTERBTN" firstAttribute="leading" secondItem="LOGINBTN" secondAttribute="leading" id="REGISTERBTN_LEADING"/>
+                            <constraint firstItem="REGISTERBTN" firstAttribute="trailing" secondItem="LOGINBTN" secondAttribute="trailing" id="REGISTERBTN_TRAILING"/>
+                            <constraint firstItem="FORGOTBTN" firstAttribute="top" secondItem="REGISTERBTN" secondAttribute="bottom" constant="14" id="FORGOTBTN_TOP"/>
+                            <constraint firstItem="FORGOTBTN" firstAttribute="centerX" secondItem="LOGINVIEW" secondAttribute="centerX" id="FORGOTBTN_CENTER"/>
+                            <constraint firstItem="FORGOTBTN" firstAttribute="height" constant="28" id="FORGOTBTN_HEIGHT"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="LOGINNAVITEM"/>
+                    <connections>
+                        <outlet property="txtCorreo" destination="EMAILFIELD" id="OUTLETEMAIL"/>
+                        <outlet property="txtContrasena" destination="PASSFIELD" id="OUTLETPASSWORD"/>
+                        <segue destination="LISTVC" kind="show" identifier="irInicio" id="LOGINTO_LIST"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="LOGINFR" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="800" y="100"/>
+        </scene>
+
+        <!-- Listado de partidos -->
+        <scene sceneID="LISTSCENE">
+            <objects>
+                <viewController id="LISTVC" customClass="ListadoViewController" customModule="NBA_App" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="LISTVIEW">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="USA NBA - Pre Season" textAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="LISTTITLE">
+                                <rect key="frame" x="20" y="8" width="353" height="24"/>
+                                <fontDescription key="fontDescription" type="system" weight="bold" pointSize="18"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Neutral location - Etihad Arena" textAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="LISTSUBTITLE">
+                                <rect key="frame" x="20" y="40" width="353" height="20"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="singleLine" rowHeight="190" estimatedRowHeight="190" sectionHeaderHeight="0" estimatedSectionHeaderHeight="0" sectionFooterHeight="0" estimatedSectionFooterHeight="0" translatesAutoresizingMaskIntoConstraints="NO" id="PARTIDOSTABLE">
+                                <rect key="frame" x="0" y="75" width="393" height="709"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="none" indentationLevel="1" indentationWidth="0.0" rowHeight="190" id="PARTIDOCELL" customClass="PartidoTableViewCell" customModule="NBA_App" customModuleProvider="target" reuseIdentifier="partidoCell">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="190"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="PARTIDOCELL" id="PARTIDOCONTENT">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="190"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Golden State Warriors" textAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="MATCHTITLE">
+                                                    <rect key="frame" x="20" y="8" width="353" height="20"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" alignment="center" distribution="equalSpacing" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="MATCHSTACK">
+                                                    <rect key="frame" x="12" y="10" width="369" height="155"/>
+                                                    <subviews>
+                                                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" distribution="fill" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="LOCALSTACK">
+                                                            <rect key="frame" x="0" y="14" width="145" height="127"/>
+                                                            <subviews>
+                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" translatesAutoresizingMaskIntoConstraints="NO" id="LOCALIMAGE">
+                                                                    <rect key="frame" x="39.5" y="0" width="66" height="66"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="width" constant="66" id="LOCALIMAGEWIDTH"/>
+                                                                        <constraint firstAttribute="height" constant="66" id="LOCALIMAGEHEIGHT"/>
+                                                                    </constraints>
+                                                                </imageView>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Equipo local" textAlignment="center" numberOfLines="2" lineBreakMode="wordWrap" translatesAutoresizingMaskIntoConstraints="NO" id="LOCALNAME">
+                                                                    <rect key="frame" x="0" y="70" width="145" height="34"/>
+                                                                    <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                                    <nil key="textColor"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="height" constant="34" id="LOCALNAMEHEIGHT"/>
+                                                                    </constraints>
+                                                                </label>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="150" textAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="LOCALSCORE">
+                                                                    <rect key="frame" x="0" y="108" width="145" height="20"/>
+                                                                    <fontDescription key="fontDescription" type="system" weight="bold" pointSize="17"/>
+                                                                    <nil key="textColor"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                            </subviews>
+                                                            <constraints>
+                                                                <constraint firstAttribute="width" constant="145" id="LOCALSTACKWIDTH"/>
+                                                            </constraints>
+                                                        </stackView>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="VS" textAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="VERSUSLABEL">
+                                                            <rect key="frame" x="155" y="67" width="28" height="21"/>
+                                                            <fontDescription key="fontDescription" type="system" weight="bold" pointSize="15"/>
+                                                            <nil key="textColor"/>
+                                                            <nil key="highlightedColor"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="width" constant="28" id="VERSUSWIDTH"/>
+                                                            </constraints>
+                                                        </label>
+                                                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" distribution="fill" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="VISITANTESTACK">
+                                                            <rect key="frame" x="193" y="14" width="145" height="127"/>
+                                                            <subviews>
+                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" translatesAutoresizingMaskIntoConstraints="NO" id="VISITANTEIMAGE">
+                                                                    <rect key="frame" x="39.5" y="0" width="66" height="66"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="width" constant="66" id="VISITANTEIMAGEWIDTH"/>
+                                                                        <constraint firstAttribute="height" constant="66" id="VISITANTEIMAGEHEIGHT"/>
+                                                                    </constraints>
+                                                                </imageView>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Equipo visitante" textAlignment="center" numberOfLines="2" lineBreakMode="wordWrap" translatesAutoresizingMaskIntoConstraints="NO" id="VISITANTENAME">
+                                                                    <rect key="frame" x="0" y="70" width="145" height="34"/>
+                                                                    <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                                    <nil key="textColor"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="height" constant="34" id="VISITANTENAMEHEIGHT"/>
+                                                                    </constraints>
+                                                                </label>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="123" textAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="VISITANTESCORE">
+                                                                    <rect key="frame" x="0" y="108" width="145" height="20"/>
+                                                                    <fontDescription key="fontDescription" type="system" weight="bold" pointSize="17"/>
+                                                                    <nil key="textColor"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                            </subviews>
+                                                            <constraints>
+                                                                <constraint firstAttribute="width" constant="145" id="VISITANTESTACKWIDTH"/>
+                                                            </constraints>
+                                                        </stackView>
+                                                    </subviews>
+                                                </stackView>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="MATCHSTACK" firstAttribute="leading" secondItem="PARTIDOCONTENT" secondAttribute="leadingMargin" id="MATCHSTACKLEADING"/>
+                                                <constraint firstItem="PARTIDOCONTENT" firstAttribute="trailingMargin" secondItem="MATCHSTACK" secondAttribute="trailing" id="MATCHSTACKTRAILING"/>
+                                                <constraint firstItem="MATCHTITLE" firstAttribute="top" secondItem="PARTIDOCONTENT" secondAttribute="topMargin" id="MATCHTITLETOP"/>
+                                                <constraint firstItem="MATCHTITLE" firstAttribute="leading" secondItem="PARTIDOCONTENT" secondAttribute="leadingMargin" constant="4" id="MATCHTITLELEADING"/>
+                                                <constraint firstAttribute="trailingMargin" secondItem="MATCHTITLE" secondAttribute="trailing" constant="4" id="MATCHTITLETRAILING"/>
+                                                <constraint firstItem="MATCHSTACK" firstAttribute="top" secondItem="MATCHTITLE" secondAttribute="bottom" constant="4" id="MATCHSTACKTOP"/>
+                                                <constraint firstAttribute="bottomMargin" secondItem="MATCHSTACK" secondAttribute="bottom" constant="8" id="MATCHSTACKBOTTOM"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="tituloPartido" destination="MATCHTITLE" id="OUTLETMATCHTITLE"/>
+                                            <outlet property="imagenLocal" destination="LOCALIMAGE" id="OUTLETLOCALIMAGE"/>
+                                            <outlet property="nombreLocal" destination="LOCALNAME" id="OUTLETLOCALNAME"/>
+                                            <outlet property="puntosLocal" destination="LOCALSCORE" id="OUTLETLOCALSCORE"/>
+                                            <outlet property="imagenVisitante" destination="VISITANTEIMAGE" id="OUTLETVISITANTEIMAGE"/>
+                                            <outlet property="nombreVisitante" destination="VISITANTENAME" id="OUTLETVISITANTENAME"/>
+                                            <outlet property="puntosVisitante" destination="VISITANTESCORE" id="OUTLETVISITANTESCORE"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="LISTSAFE"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="LISTTITLE" firstAttribute="top" secondItem="LISTSAFE" secondAttribute="top" constant="10" id="LISTTITLETOP"/>
+                            <constraint firstItem="LISTTITLE" firstAttribute="leading" secondItem="LISTSAFE" secondAttribute="leading" constant="20" id="LISTTITLELEADING"/>
+                            <constraint firstItem="LISTSAFE" firstAttribute="trailing" secondItem="LISTTITLE" secondAttribute="trailing" constant="20" id="LISTTITLETRAILING"/>
+                            <constraint firstItem="LISTSUBTITLE" firstAttribute="top" secondItem="LISTTITLE" secondAttribute="bottom" constant="6" id="LISTSUBTITLETOP"/>
+                            <constraint firstItem="LISTSUBTITLE" firstAttribute="leading" secondItem="LISTSAFE" secondAttribute="leading" constant="20" id="LISTSUBTITLELEADING"/>
+                            <constraint firstItem="LISTSAFE" firstAttribute="trailing" secondItem="LISTSUBTITLE" secondAttribute="trailing" constant="20" id="LISTSUBTITLETRAILING"/>
+                            <constraint firstItem="PARTIDOSTABLE" firstAttribute="top" secondItem="LISTSUBTITLE" secondAttribute="bottom" constant="10" id="TABLETOP"/>
+                            <constraint firstItem="PARTIDOSTABLE" firstAttribute="leading" secondItem="LISTSAFE" secondAttribute="leading" id="TABLELEADING"/>
+                            <constraint firstItem="LISTSAFE" firstAttribute="trailing" secondItem="PARTIDOSTABLE" secondAttribute="trailing" id="TABLETRAILING"/>
+                            <constraint firstItem="LISTSAFE" firstAttribute="bottom" secondItem="PARTIDOSTABLE" secondAttribute="bottom" id="TABLEBOTTOM"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="LISTNAVITEM"/>
+                    <connections>
+                        <outlet property="partidosTableView" destination="PARTIDOSTABLE" id="OUTLETTABLE"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="LISTFR" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1700" y="100"/>
+        </scene>
+
+        <!-- Navigation Controller -->
+        <scene sceneID="NAVSCENE">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="NAVVC" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="NAVBAR">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="54"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="LOGINVC" kind="relationship" relationship="rootViewController" id="NAVROOTLOGIN"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="NAVFR" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="100" y="100"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="NBA_Logo " width="162" height="360"/>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.2352941176" green="0.2352941176" blue="0.262745098" alpha="0.6" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
